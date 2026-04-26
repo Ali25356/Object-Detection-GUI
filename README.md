@@ -55,5 +55,4 @@ Developed a real-time object detection desktop application using YOLO and OpenCV
 
 
 
-Just tell me 👍
-```
+
