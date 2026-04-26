@@ -1,5 +1,4 @@
-Got it 👍 — here is a **clean, fully professional README in English** (no emojis, no Arabic).
-Paste this directly into your README file:
+
 
 ---
 
